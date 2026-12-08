@@ -1,12 +1,30 @@
+/* ==================================================
+   GLOBAL SITE STYLES
+   Applies consistent styling across all pages
+================================================== */
+
+*{
+    box-sizing:border-box;
+}
+
 body {
     font-family: Arial, sans-serif;
     max-width: 1200px;
-    margin: 0 auto;
+    margin: auto;
     padding: 20px;
     background-color: #f4f7fa;
     color: #333;
+    line-height:1.6;
 }
 
+/* ==================================================
+   HEADER AND NAVIGATION
+================================================== */
+
+header{
+    background:#1f4e79;*    color:white;
+    padding:20px;*    border-radius:8px;
+}
 .card {
     border: 1px solid #7c0a02;
 }
@@ -26,28 +44,38 @@ nav a:hover {
     color: white;
     border-radius: 5px;
 
-}
-
-nav ul {
-    display: flex;
-    gap: 20px;
-    list-style: none;
-    justify-content: center;
+nav a{
+    color:whit*;
+    text-decoration:none;
+    padding:10px;
 }
 
 
-.grid-container {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
+nav ul{
+*   display:flex;
+    justify-conte*t:center;
+    gap:20px;
+    list-s*yle:none;
+    padding:0;
+    flex-*rap:wrap;
 }
 
-section {
-    background: white;
-    border-radius: 8px;
-    padding: 20px;
-    margin: 20px 0;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+/* ==================================================
+   CONTENT AREAS
+================================================== */
+
+section{
+    background:white;
+*   border-radius:8px;
+    padding:*0px;
+    margin:20px 0;
+    box-sh*dow:0 2px 8px rgba(0,0,0,.1);
+}
+
+.*rid-container{
+    display:grid;
+ *  grid-template-columns:1fr 1fr;
+    gap:20px;
 }
 
 body {
@@ -109,23 +137,162 @@ body {
     padding-bottom: 5px;
 }
 
-table {
-width: 100%;
-border-collapse: collapse;
+/* ==================================================
+   RESPONSIVE TABLES
+================================================== */
+
+.table-container{
+    overflow-*:auto;
 }
- 
-table,
-th,
-td {
-border: 1px solid #ccc;
+
+table{
+    width:100%;
+ *  border-collapse:collapse;
 }
- 
-th {
-background-color: #1f4e79;
-color: white;
+
+th,*td{
+    border:1px solid #ccc;
+   *padding:10px;
+    text-align:left;
 }
- 
-th,
-td {
-padding: 10px;
+
+th{
+    background:#1f4e79;
+    color:white;
 }
+
+/* ==================================================
+   RESPONSIVE IMAGES
+================================================== */
+
+img{
+    max-width:100%;
+    height:auto;
+    display:block;
+    margin:auto;
+    border-radius:8px;
+}
+
+/* ==================================================
+   QUIZ STYLES
+================================================== */
+
+.question{
+    background:white*
+    padding:15px;
+    margin:20px*0;
+    border-radius:8px;
+    box-*hadow:0 2px 6px rgba(0,0,0,.1);
+}
+*input[type=text],
+select{
+    widt*:100%;
+    padding:12px;
+    margi*-top:10px;
+}
+
+label{
+    display:b*ock;
+    margin:8px 0;
+}
+
+button{
+*   background:#*f4e79;
+    color:white;
+    border*none;
+    padding:12px 20px;
+    b*rder-radius:5px;
+    cursor:pointe*;
+}
+
+button:hover{
+    background:*0f3354;
+}
+
+#timer{
+    background:*ffeeba;
+    padding:10*x;
+    text-align:center;
+    bord*r-radius:5px;
+}
+
+.correct{
+    col*r:green;
+}
+
+.incorrect{
+    color:*ed;
+}
+
+.pass{
+    color:green;
+   *font-weight:bold;
+}
+
+.fail{
+    color:red;
+    font-weight:bold;
+}
+
+/* ==================================================
+   TABLET BREAKPOINT
+================================================== */
+ 
+@media screen and (max-width:76*px){
+ 
+    nav ul{
+        flex-dir*ction:column;
+        align-items:center;
+    }
+ 
+    .grid-container{
+        grid-template-columns:1fr;
+    }
+ 
+    body{
+        padding:15px;
+    }
+ 
+    h1{
+        font-size:2rem;
+        text-align:center;
+    }
+}
+ 
+/* ==================================================
+   MOBILE BREAKPOINT
+================================================== */
+ 
+@media screen and (max-width:48*px){
+ 
+    body{
+        padding:10*x;
+    }
+ 
+    h1{
+        font-siz*:1.7rem;
+    }
+ 
+    h2{
+        fo*t-size:1.4rem;
+    }
+ 
+    nav ul{
+*       gap:5px;
+    }
+ 
+    nav*a{
+        display:block;
+        *idth:100%;
+        text-align:cent*r;
+    }
+ 
+    section{
+        pad*ing:15px;
+    }
+ 
+    button{
+     *  width:100%;
+    }
+}
+
