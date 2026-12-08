@@ -17,208 +17,182 @@ body{
     line-height:1.6;
 }
 
-/* ==================================================
-   HEADER AND NAVIGATION
-================================================== */
-
-header{
-    background:#1f4e79;*    color:white;
-    padding:20px;*    border-radius:8px;
+.card {
+    border: 1px solid #7c0a02;
 }
 
-nav ul{
-*   display:flex;
-    justify-conte*t:center;
-    gap:20px;
-    list-s*yle:none;
-    padding:0;
-    flex-*rap:wrap;
+#main-title {
+    color: lightblue;
 }
 
-nav a{
-    color:whit*;
-    text-decoration:none;
-    padding:10px;
+nav {
+    background-color: #3894eb;
+    padding: 15px;
+    border-radius: 8px;
 }
 
-nav a:hover{
-    background:#0078d4;
-    border-radius:5px;
+nav a:hover {
+    background-color: #0078d4;
+    color: white;
+    border-radius: 5px;
+
 }
 
-/* ==================================================
-   CONTENT AREAS
-================================================== */
+@media screen and (max-width: 768px) {
 
-section{
-    background:white;
-*   border-radius:8px;
-    padding:*0px;
-    margin:20px 0;
-    box-sh*dow:0 2px 8px rgba(0,0,0,.1);
-}
-
-.*rid-container{
-    display:grid;
- *  grid-template-columns:1fr 1fr;
-    gap:20px;
-}
-
-/* ==================================================
-   RESPONSIVE IMAGES
-================================================== */
-
-img{
-    max-width:100%;
-    height:auto;
-    display:block;
-    margin:auto;
-    border-radius:8px;
-}
-
-/* ==================================================
-   RESPONSIVE TABLES
-================================================== */
-
-.table-container{
-    overflow-*:auto;
-}
-
-table{
-    width:100%;
- *  border-collapse:collapse;
-}
-
-th,*td{
-    border:1px solid #ccc;
-   *padding:10px;
-    text-align:left;
-}
-
-th{
-    background:#1f4e79;
-    color:white;
-}
-
-/* ==================================================
-   QUIZ STYLES
-================================================== */
-
-.question{
-    background:white*
-    padding:15px;
-    margin:20px*0;
-    border-radius:8px;
-    box-*hadow:0 2px 6px rgba(0,0,0,.1);
-}
-*input[type=text],
-select{
-    widt*:100%;
-    padding:12px;
-    margi*-top:10px;
-}
-
-label{
-    display:b*ock;
-    margin:8px 0;
-}
-
-button{
-*   background:#*f4e79;
-    color:white;
-    border*none;
-    padding:12px 20px;
-    b*rder-radius:5px;
-    cursor:pointe*;
-}
-
-button:hover{
-    background:*0f3354;
-}
-
-#timer{
-    background:*ffeeba;
-    padding:10*x;
-    text-align:center;
-    bord*r-radius:5px;
-}
-
-.correct{
-    col*r:green;
-}
-
-.incorrect{
-    color:*ed;
-}
-
-.pass{
-    color:green;
-   *font-weight:bold;
-}
-
-.fail{
-    color:red;
-    font-weight:bold;
-}
-
-/* ==================================================
-   TABLET BREAKPOINT
-================================================== */
-
-@media screen and (max-width:76*px){
-
-    nav ul{
-        flex-dir*ction:column;
-        align-items:center;
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
     }
 
-    .grid-container{
-        grid-template-columns:1fr;
-    }
-
-    body{
-        padding:15px;
-    }
-
-    h1{
-        font-size:2rem;
-        text-align:center;
+    nav a {
+        display: block;
+        padding: 10px;
+        text-align: center;
     }
 }
 
-/* ==================================================
-   MOBILE BREAKPOINT
-================================================== */
 
-@media screen and (max-width:48*px){
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
 
-    body{
-        padding:10*x;
+section {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+body {
+    background-color: #ffff;
+    color: #333;
+}
+
+.page-title {
+    text-align: center;
+}
+
+.history-page h1 {
+    text-align: center;
+}
+
+.home-title {
+    text-align: center;
+}
+
+.concepts-page h1 {
+    text-align: center;
+}
+
+.about-page p {
+    font-size: 22px;
+}
+
+.key-terms li {
+    line-height: 2;
+}
+
+.table-of-contents li {
+    overflow-x: auto;
+}
+
+.architecture-page {
+    background-color: #ffff;
+}
+
+.references-list li {
+    line-height: 2;
+    margin-bottom: 10px;
+}
+
+.home-page {
+    background-color: white;
+}
+
+.concepts-page {
+    background-color: white;
+}
+
+.about-page {
+    background-color: white;
+}
+
+.history-page h2 {
+    border-bottom: 2px solid black;
+    padding-bottom: 5px;
+}
+
+table {
+width: 100%;
+border-collapse: collapse;
+}
+ 
+table,
+th,
+td {
+border: 1px solid #ccc;
+}
+ 
+th {
+background-color: #1f4e79;
+color: white;
+}
+ 
+th,
+td {
+padding: 10px;
+}
+
+/* Tablet */
+@media screen and (max-width: 768px) {
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
     }
 
-    h1{
-        font-siz*:1.7rem;
+    .grid-container {
+        grid-template-columns: 1fr;
     }
 
-    h2{
-        fo*t-size:1.4rem;
+    body {
+        padding: 10px;
+    }
+}
+
+/* Mobile */
+@media screen and (max-width: 480px) {
+
+    h1 {
+        font-size: 1.8rem;
     }
 
-    nav ul{
-*       gap:5px;
+    nav {
+        padding: 10px;
     }
 
-    nav*a{
-        display:block;
-        *idth:100%;
-        text-align:cent*r;
+    img {
+        width: 100%;
+        height: auto;
     }
 
-    section{
-        pad*ing:15px;
+    table {
+        display: block;
+        overflow-x: auto;
     }
+}
 
-    button{
-     *  width:100%;
-    }
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Responsive navigation menu */
+nav ul {
+    display: flex;
 }
