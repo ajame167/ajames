@@ -1,131 +1,224 @@
-body {
-    font-family: Arial, sans-serif;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 20px;
-    background-color: #f4f7fa;
-    color: #333;
+/* ==================================================
+   GLOBAL SITE STYLES
+   Applies consistent styling across all pages
+================================================== */
+
+*{
+    box-sizing:border-box;
 }
 
-.card {
-    border: 1px solid #7c0a02;
+body{
+    font-family:Arial, sans-serif;
+    max-width:1200px;
+    margin:auto;
+    padding:20px;
+    color:#333;
+    background:#f4f7fa;
+    line-height:1.6;
 }
 
-#main-title {
-    color: lightblue;
+/* ==================================================
+   HEADER AND NAVIGATION
+================================================== */
+
+header{
+    background:#1f4e79;*    color:white;
+    padding:20px;*    border-radius:8px;
 }
 
-nav {
-    background-color: #3894eb;
-    padding: 15px;
-    border-radius: 8px;
+nav ul{
+*   display:flex;
+    justify-conte*t:center;
+    gap:20px;
+    list-s*yle:none;
+    padding:0;
+    flex-*rap:wrap;
 }
 
-nav a:hover {
-    background-color: #0078d4;
-    color: white;
-    border-radius: 5px;
-
+nav a{
+    color:whit*;
+    text-decoration:none;
+    padding:10px;
 }
 
-nav ul {
-    display: flex;
-    gap: 20px;
-    list-style: none;
-    justify-content: center;
+nav a:hover{
+    background:#0078d4;
+    border-radius:5px;
 }
 
+/* ==================================================
+   CONTENT AREAS
+================================================== */
 
-.grid-container {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
-}
-
-section {
-    background: white;
-    border-radius: 8px;
-    padding: 20px;
-    margin: 20px 0;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+section{
+    background:white;
+*   border-radius:8px;
+    padding:*0px;
+    margin:20px 0;
+    box-sh*dow:0 2px 8px rgba(0,0,0,.1);
 }
 
-body {
-    background-color: #ffff;
-    color: #333;
+.*rid-container{
+    display:grid;
+ *  grid-template-columns:1fr 1fr;
+    gap:20px;
 }
 
-.page-title {
-    text-align: center;
+/* ==================================================
+   RESPONSIVE IMAGES
+================================================== */
+
+img{
+    max-width:100%;
+    height:auto;
+    display:block;
+    margin:auto;
+    border-radius:8px;
 }
 
-.history-page h1 {
-    text-align: center;
+/* ==================================================
+   RESPONSIVE TABLES
+================================================== */
+
+.table-container{
+    overflow-*:auto;
 }
 
-.home-title {
-    text-align: center;
+table{
+    width:100%;
+ *  border-collapse:collapse;
 }
 
-.concepts-page h1 {
-    text-align: center;
+th,*td{
+    border:1px solid #ccc;
+   *padding:10px;
+    text-align:left;
 }
 
-.about-page p {
-    font-size: 22px;
+th{
+    background:#1f4e79;
+    color:white;
 }
 
-.key-terms li {
-    line-height: 2;
+/* ==================================================
+   QUIZ STYLES
+================================================== */
+
+.question{
+    background:white*
+    padding:15px;
+    margin:20px*0;
+    border-radius:8px;
+    box-*hadow:0 2px 6px rgba(0,0,0,.1);
+}
+*input[type=text],
+select{
+    widt*:100%;
+    padding:12px;
+    margi*-top:10px;
 }
 
-.table-of-contents li {
-    line-height: 2;
+label{
+    display:b*ock;
+    margin:8px 0;
 }
 
-.architecture-page {
-    background-color: #ffff;
+button{
+*   background:#*f4e79;
+    color:white;
+    border*none;
+    padding:12px 20px;
+    b*rder-radius:5px;
+    cursor:pointe*;
 }
 
-.references-list li {
-    line-height: 2;
-    margin-bottom: 10px;
+button:hover{
+    background:*0f3354;
 }
 
-.home-page {
-    background-color: white;
+#timer{
+    background:*ffeeba;
+    padding:10*x;
+    text-align:center;
+    bord*r-radius:5px;
 }
 
-.concepts-page {
-    background-color: white;
+.correct{
+    col*r:green;
 }
 
-.about-page {
-    background-color: white;
+.incorrect{
+    color:*ed;
 }
 
-.history-page h2 {
-    border-bottom: 2px solid black;
-    padding-bottom: 5px;
+.pass{
+    color:green;
+   *font-weight:bold;
 }
 
-table {
-width: 100%;
-border-collapse: collapse;
+.fail{
+    color:red;
+    font-weight:bold;
 }
- 
-table,
-th,
-td {
-border: 1px solid #ccc;
+
+/* ==================================================
+   TABLET BREAKPOINT
+================================================== */
+
+@media screen and (max-width:76*px){
+
+    nav ul{
+        flex-dir*ction:column;
+        align-items:center;
+    }
+
+    .grid-container{
+        grid-template-columns:1fr;
+    }
+
+    body{
+        padding:15px;
+    }
+
+    h1{
+        font-size:2rem;
+        text-align:center;
+    }
 }
- 
-th {
-background-color: #1f4e79;
-color: white;
-}
- 
-th,
-td {
-padding: 10px;
+
+/* ==================================================
+   MOBILE BREAKPOINT
+================================================== */
+
+@media screen and (max-width:48*px){
+
+    body{
+        padding:10*x;
+    }
+
+    h1{
+        font-siz*:1.7rem;
+    }
+
+    h2{
+        fo*t-size:1.4rem;
+    }
+
+    nav ul{
+*       gap:5px;
+    }
+
+    nav*a{
+        display:block;
+        *idth:100%;
+        text-align:cent*r;
+    }
+
+    section{
+        pad*ing:15px;
+    }
+
+    button{
+     *  width:100%;
+    }
 }
