@@ -297,9 +297,13 @@ button:hover{
 }
 
 .history-page li {
-    font-size: 1.75rem;
+    font-size: 1.7rem;
 }
 
 .architecture-page p {
-    font-size: 1.3rem;
+    font-size: 1.7rem;
+}
+
+.architecture-page ol {
+    font-size: 1.7rem;
 }
