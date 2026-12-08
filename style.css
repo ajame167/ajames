@@ -307,3 +307,7 @@ button:hover{
 .architecture-page ol {
     font-size: 1.7rem;
 }
+
+.spacer {
+    height: 40px;
+}
