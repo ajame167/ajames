@@ -315,3 +315,10 @@ button:hover{
 .history-title {
     margin-bottom: 120px;
 }
+
+/* History timeline */
+.timeline li {
+    font-size: 1.7rem;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
