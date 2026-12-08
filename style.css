@@ -297,5 +297,9 @@ button:hover{
 }
 
 .history-page li {
-    font-size: 1.25rem;
+    font-size: 1.75rem;
+}
+
+.architecture-page p {
+    font-size: 1.3rem;
 }
