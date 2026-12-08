@@ -309,5 +309,9 @@ button:hover{
 }
 
 .spacer {
-    height: 40px;
+    height: 100px;
+}
+
+.history-title {
+    margin-bottom: 120px;
 }
