@@ -1,10 +1,10 @@
-body{
-    font-family:Arial, sans-serif;
-    max-width:1200px;
-    margin:auto;
-    padding:20px;
-    color:#333;
-    background:#f4f7fa;
+body {
+    font-family: Arial, sans-serif;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f4f7fa;
+    color: #333;
 }
 
 .card {
@@ -28,18 +28,11 @@ nav a:hover {
 
 }
 
-@media screen and (max-width: 768px) {
-
-    nav ul {
-        flex-direction: column;
-        gap: 10px;
-    }
-
-    nav a {
-        display: block;
-        padding: 10px;
-        text-align: center;
-    }
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    justify-content: center;
 }
 
 
@@ -87,7 +80,7 @@ body {
 }
 
 .table-of-contents li {
-    overflow-x: auto;
+    line-height: 2;
 }
 
 .architecture-page {
@@ -135,54 +128,4 @@ color: white;
 th,
 td {
 padding: 10px;
-}
-
-/* Tablet */
-@media screen and (max-width: 768px) {
-
-    nav ul {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .grid-container {
-        grid-template-columns: 1fr;
-    }
-
-    body {
-        padding: 10px;
-    }
-}
-
-/* Mobile */
-@media screen and (max-width: 480px) {
-
-    h1 {
-        font-size: 1.8rem;
-    }
-
-    nav {
-        padding: 10px;
-    }
-
-    img {
-        width: 100%;
-        height: auto;
-    }
-
-    table {
-        display: block;
-        overflow-x: auto;
-    }
-}
-
-img {
-    max-width: 100%;
-    height: auto;
-    display: block;
-}
-
-/* Responsive navigation menu */
-nav ul {
-    display: flex;
 }
